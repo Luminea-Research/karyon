@@ -1,0 +1,72 @@
+{
+  "device": "cuda",
+  "gates": {
+    "G0_ast_isolation": {
+      "passed": true,
+      "checked_files": 5
+    },
+    "G1_mendelian_1_2_1": {
+      "passed": true,
+      "counts_pp_p0_00": [
+        1010,
+        1972,
+        1018
+      ],
+      "chi2": 0.816,
+      "p_value": 0.665
+    },
+    "G2_emergent_dominance": {
+      "passed": true,
+      "homozygote_max_diff": 0.0,
+      "mean_h_dom_2n_hill": 0.6605,
+      "mean_h_dom_2n_linear": 0.5093,
+      "frac_loci_h_gt_060": 0.74
+    },
+    "G3_hardy_weinberg": {
+      "passed": true,
+      "p_hat": 0.3253,
+      "obs_AA_Aa_aa": [
+        217,
+        867,
+        916
+      ],
+      "p_value": 0.5804
+    },
+    "G4_chromosomal_linkage": {
+      "passed": true,
+      "r_adjacent_d1": 0.0935,
+      "r_distant_d15": 0.6878,
+      "r_inter_chromosome": 0.496
+    },
+    "G5_heritability": {
+      "passed": true,
+      "narrow_sense_h2_slope": 0.7276,
+      "pearson_r": 0.5259
+    },
+    "G6_smooth_dfe": {
+      "passed": true,
+      "median_abs_delta_y": 0.00022,
+      "q95_abs_delta_y": 0.02607
+    },
+    "G7_f1_recombination_load_gate": {
+      "passed": true,
+      "f1_minus_midparent_E1": -0.00259,
+      "v4_reference_loss": -0.0924
+    },
+    "G8_G9_apomixis_and_determinism": {
+      "passed": true,
+      "max_abs_diff": 0.0
+    },
+    "G10_functional_dominance_reversal_E2": {
+      "passed": true,
+      "dominance_of_W_in_warm": 0.8791,
+      "dominance_of_E_in_cold": 0.8791,
+      "heterozygote_w_out_warm": 2.0952,
+      "heterozygote_w_out_cold": -2.0952
+    },
+    "G11_all_repro_modes_smoke": {
+      "passed": true
+    }
+  },
+  "elapsed_sec": 28.54
+}

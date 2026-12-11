@@ -1,0 +1,36 @@
+{
+  "tier": "Tier_L (k=100, N=1024, G=5760)",
+  "L40S": {
+    "gpu_name": "NVIDIA L40S",
+    "vram_total_gb": 44.44,
+    "hourly_usd": 1.95,
+    "compile_warmup_sec": 60.06,
+    "t_step_only_sec": 0.4263,
+    "t_cg_8ep_sec": 1.2963,
+    "t_gen_amortized_20g_sec": 0.4912,
+    "peak_vram_gb": 10.237,
+    "per_arm_minutes": 43.16,
+    "est_16arm_holdout_hours": 11.51,
+    "est_16arm_holdout_usd": 22.44,
+    "sample_mean_alive_end": 934.6,
+    "sample_mean_ne": 371.5,
+    "sample_mean_ycg": -0.304
+  },
+  "A100_80GB": {
+    "gpu_name": "NVIDIA A100 80GB PCIe",
+    "vram_total_gb": 79.28,
+    "hourly_usd": 2.5,
+    "compile_warmup_sec": 50.16,
+    "t_step_only_sec": 0.3204,
+    "t_cg_8ep_sec": 1.0693,
+    "t_gen_amortized_20g_sec": 0.374,
+    "peak_vram_gb": 10.237,
+    "per_arm_minutes": 32.61,
+    "est_16arm_holdout_hours": 8.7,
+    "est_16arm_holdout_usd": 21.74,
+    "sample_mean_alive_end": 934.4,
+    "sample_mean_ne": 371.7,
+    "sample_mean_ycg": -0.3019
+  },
+  "cost_optimal_gpu": "A100-80GB"
+}

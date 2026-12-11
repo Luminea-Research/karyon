@@ -1,0 +1,213 @@
+{
+  "project": "Project Karyon (V5.1)",
+  "release_tag": "v0.1.0-preregistration",
+  "frozen_utc": "2026-12-11T14:24:06Z",
+  "holdout_seeds_untouched": true,
+  "holdout_seed_range": [
+    90001,
+    90100
+  ],
+  "k_holdout_worlds": 100,
+  "blind_pilot_seed_range": [
+    10001,
+    10016
+  ],
+  "locked_tost_delta_eq_e0": 0.02425,
+  "karyon_config": {
+    "n_max": 1024,
+    "num_habitats": 4,
+    "migration_rate": 0.04,
+    "n_neurons": 48,
+    "n_tf": 8,
+    "n_morphogens": 4,
+    "n_inputs": 14,
+    "n_outputs": 3,
+    "d_code": 8,
+    "t_dev": 6,
+    "lambda_dev": 0.5,
+    "hill_h": 2.0,
+    "hill_kd": 0.5,
+    "g_w": 1.15,
+    "tau_w": 0.12,
+    "dev_chunk_size": 16384,
+    "sigma_init": 0.05,
+    "founder_kappa": 0.95,
+    "founder_basal": 0.35,
+    "lambda_cx": 0.5,
+    "modifier_mut_sigma": 0.04,
+    "mu_prom_per_allele": 0.016,
+    "mu_code_per_allele": 0.008,
+    "sigma_mut": 0.06,
+    "mu_null_per_allele": 0.00016,
+    "mu_dup_per_allele": 0.00012,
+    "mu_del_per_allele": 8e-05,
+    "mu_addr_per_allele": 4e-05,
+    "u1n_equal_zygote": false,
+    "mu_defect_per_allele": 0.0003,
+    "s_defect": 0.04,
+    "h_defect": 0.25,
+    "lifetime_ticks": 64,
+    "basal_cost_per_tick": 0.0022,
+    "move_cost_scale": 0.0008,
+    "shield_cost_scale": 0.001,
+    "synapse_cost": 1.5e-05,
+    "e0_food_yield": 0.03,
+    "e1_chem_yield": 0.22,
+    "e1_toxin_penalty": 0.195,
+    "e1_beacon_yield": 0.26,
+    "e1_thermal_drain": 0.0045,
+    "pulse_period": 8,
+    "e2_period_axis1": 160,
+    "e2_period_axis2": 240,
+    "e_init": 0.65,
+    "e_min_viable": 0.15,
+    "f0_fertility": 2.8,
+    "tournament_k": 3,
+    "max_clonal_offspring": 4,
+    "max_sexual_gametes": 8,
+    "g_end": 5760,
+    "cg_interval": 20,
+    "cg_late_window": 480,
+    "cg_episodes": 8,
+    "y_extinct_floor": -1.0
+  },
+  "arms": {
+    "A01": {
+      "arm_id": "A01",
+      "env_id": "E0",
+      "dosage_mode": "2n_hill",
+      "repro_mode": "apomixis",
+      "load_enabled": false,
+      "description": "Static E0 diploid apomictic reference"
+    },
+    "A02": {
+      "arm_id": "A02",
+      "env_id": "E0",
+      "dosage_mode": "2n_hill",
+      "repro_mode": "sexual",
+      "load_enabled": false,
+      "description": "Static E0 diploid sexual recombination load test"
+    },
+    "A03": {
+      "arm_id": "A03",
+      "env_id": "E1",
+      "dosage_mode": "2n_hill",
+      "repro_mode": "apomixis",
+      "load_enabled": false,
+      "description": "Combinatorial E1 diploid apomictic reference"
+    },
+    "A04": {
+      "arm_id": "A04",
+      "env_id": "E1",
+      "dosage_mode": "2n_hill",
+      "repro_mode": "sexual",
+      "load_enabled": false,
+      "description": "Primary Pillar P1: Combinatorial E1 diploid sexual"
+    },
+    "A05": {
+      "arm_id": "A05",
+      "env_id": "E1",
+      "dosage_mode": "2n_hill",
+      "repro_mode": "free_shuffle",
+      "load_enabled": false,
+      "description": "E1 unlinked habitat-wide free locus shuffle (r=0.5)"
+    },
+    "A06": {
+      "arm_id": "A06",
+      "env_id": "E1",
+      "dosage_mode": "1n_haploid",
+      "repro_mode": "apomixis",
+      "load_enabled": false,
+      "description": "E1 haploid clonal control (per-allele mu matched)"
+    },
+    "A07": {
+      "arm_id": "A07",
+      "env_id": "E1",
+      "dosage_mode": "2n_linear",
+      "repro_mode": "sexual",
+      "load_enabled": false,
+      "description": "E1 diploid sexual without dominance (h_dom=0.5)"
+    },
+    "A08": {
+      "arm_id": "A08",
+      "env_id": "E2",
+      "dosage_mode": "2n_hill",
+      "repro_mode": "apomixis",
+      "load_enabled": false,
+      "description": "Two-axis cyclic E2 diploid apomictic reference"
+    },
+    "A09": {
+      "arm_id": "A09",
+      "env_id": "E2",
+      "dosage_mode": "2n_hill",
+      "repro_mode": "sexual",
+      "load_enabled": false,
+      "description": "Primary Pillar P2: Cyclic E2 diploid sexual"
+    },
+    "A10": {
+      "arm_id": "A10",
+      "env_id": "E0",
+      "dosage_mode": "2n_hill",
+      "repro_mode": "modifier",
+      "load_enabled": false,
+      "description": "Neutral E0 drift reference for p_sex modifier locus"
+    },
+    "A11": {
+      "arm_id": "A11",
+      "env_id": "E2",
+      "dosage_mode": "1n_haploid",
+      "repro_mode": "apomixis",
+      "load_enabled": false,
+      "description": "Cyclic E2 haploid clonal control"
+    },
+    "A12": {
+      "arm_id": "A12",
+      "env_id": "E2",
+      "dosage_mode": "2n_linear",
+      "repro_mode": "sexual",
+      "load_enabled": false,
+      "description": "Cyclic E2 diploid sexual without dominance (h_dom=0.5)"
+    },
+    "A13": {
+      "arm_id": "A13",
+      "env_id": "E1",
+      "dosage_mode": "2n_hill",
+      "repro_mode": "apomixis",
+      "load_enabled": true,
+      "description": "E1-Load diploid apomictic under partially recessive load"
+    },
+    "A14": {
+      "arm_id": "A14",
+      "env_id": "E1",
+      "dosage_mode": "2n_hill",
+      "repro_mode": "sexual",
+      "load_enabled": true,
+      "description": "Primary Pillar P3: E1-Load diploid sexual load purging"
+    },
+    "A15": {
+      "arm_id": "A15",
+      "env_id": "E2",
+      "dosage_mode": "2n_hill",
+      "repro_mode": "modifier",
+      "load_enabled": false,
+      "description": "Endogenous evolution of p_sex modifier in cyclic E2"
+    },
+    "A16": {
+      "arm_id": "A16",
+      "env_id": "E2",
+      "dosage_mode": "2n_hill",
+      "repro_mode": "anisogamous_2x",
+      "load_enabled": false,
+      "description": "Unconfounded two-fold cost of males in cyclic E2"
+    }
+  },
+  "stage2b_power_audit": {
+    "k_worlds": 100,
+    "sesoi_bottleneck_dz": 0.35,
+    "n_trials": 10000,
+    "empirical_global_null_fwer": 0.0388,
+    "power_single_active_pillar_at_sesoi": 0.8145,
+    "power_at_least_one_when_all_active": 0.9871,
+    "power_all_three_simultaneously": 0.7612
+  }
+}

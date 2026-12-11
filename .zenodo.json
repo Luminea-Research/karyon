@@ -1,0 +1,22 @@
+{
+  "title": "Karyon: Diploid Developmental Genetics, Emergent Functional Dominance, and Meiotic Recombination in Evolving Recurrent Neural Controllers (Executable Preregistration)",
+  "upload_type": "software",
+  "description": "Frozen executable preregistration (v0.1.0-preregistration) for Project Karyon (V5.1), locking the 16-arm diploid developmental genetics engine, 12 passed Stage-1a biological and dominance validation gates, full-horizon (G = 5,760) blind clonal calibration on Pilot worlds 10,001..10,016, 10,000-trial composite Intersection-Union Truth-Table power audit, and cryptographic SHA-256 manifest prior to executing any Holdout world seed (90,001..90,100; k = 100 worlds x N = 1,024 organisms x G = 5,760 generations).",
+  "creators": [
+    {
+      "name": "Schweizer, Martin",
+      "affiliation": "Luminea Research \u2014 Independent AI Research, Munich, Germany"
+    }
+  ],
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "keywords": [
+    "neuroevolution",
+    "diploid developmental genetics",
+    "meiotic recombination",
+    "functional dominance reversal",
+    "genomic bottleneck",
+    "artificial life",
+    "executable preregistration"
+  ]
+}

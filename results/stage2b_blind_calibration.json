@@ -1,0 +1,257 @@
+{
+  "locked_tier": "Tier_L",
+  "locked_gpu": "A100-80GB",
+  "k_holdout_worlds": 100,
+  "n_max": 1024,
+  "g_end": 5760,
+  "blind_pilot_seeds": [
+    10001,
+    10016
+  ],
+  "calibrated_e0_food_yield": 0.03,
+  "locked_tost_delta_eq_e0": 0.02425,
+  "e0_tuning_history": [
+    {
+      "arm_id": "A01",
+      "env_id": "E0",
+      "e0_food_yield": 0.095,
+      "elapsed_sec": 329.76,
+      "mean_y_gen0": -0.2511,
+      "mean_y_late": 0.86884,
+      "sd_y_late": 0.25476,
+      "mean_alive_end": 1024.0,
+      "extinct_worlds_out_of_16": 0,
+      "mean_ne_late": 643.7,
+      "arena_cg_pearson_r": 0.9999,
+      "meselson_final": 0.7813947200775146,
+      "dfe_sham_controlled": null,
+      "haigh_diploid_regime": null
+    },
+    {
+      "arm_id": "A01",
+      "env_id": "E0",
+      "e0_food_yield": 0.03,
+      "elapsed_sec": 343.17,
+      "mean_y_gen0": -0.28723,
+      "mean_y_late": 0.15409,
+      "sd_y_late": 0.03302,
+      "mean_alive_end": 1024.0,
+      "extinct_worlds_out_of_16": 0,
+      "mean_ne_late": 643.9,
+      "arena_cg_pearson_r": 0.9997,
+      "meselson_final": 0.7796430587768555,
+      "dfe_sham_controlled": null,
+      "haigh_diploid_regime": null
+    },
+    {
+      "arm_id": "A01",
+      "env_id": "E0",
+      "e0_food_yield": 0.03,
+      "elapsed_sec": 317.65,
+      "mean_y_gen0": -0.28723,
+      "mean_y_late": 0.13471,
+      "sd_y_late": 0.06929,
+      "mean_alive_end": 1024.0,
+      "extinct_worlds_out_of_16": 0,
+      "mean_ne_late": 644.9,
+      "arena_cg_pearson_r": 0.9999,
+      "meselson_final": 0.7734365463256836,
+      "dfe_sham_controlled": null,
+      "haigh_diploid_regime": null
+    }
+  ],
+  "clonal_pilot_arms_full_horizon": {
+    "A01": {
+      "arm_id": "A01",
+      "env_id": "E0",
+      "e0_food_yield": 0.03,
+      "elapsed_sec": 317.65,
+      "mean_y_gen0": -0.28723,
+      "mean_y_late": 0.13471,
+      "sd_y_late": 0.06929,
+      "mean_alive_end": 1024.0,
+      "extinct_worlds_out_of_16": 0,
+      "mean_ne_late": 644.9,
+      "arena_cg_pearson_r": 0.9999,
+      "meselson_final": 0.7734365463256836,
+      "dfe_sham_controlled": null,
+      "haigh_diploid_regime": null
+    },
+    "A03": {
+      "arm_id": "A03",
+      "env_id": "E1",
+      "e0_food_yield": 0.095,
+      "elapsed_sec": 404.33,
+      "mean_y_gen0": -0.34915,
+      "mean_y_late": 0.17701,
+      "sd_y_late": 0.3082,
+      "mean_alive_end": 979.8,
+      "extinct_worlds_out_of_16": 0,
+      "mean_ne_late": 612.5,
+      "arena_cg_pearson_r": 0.9999,
+      "meselson_final": 0.8161420822143555,
+      "dfe_sham_controlled": {
+        "n_assayed_organisms": 3913,
+        "unpaired_sham_sd": 0.21299,
+        "paired_mut_minus_sham_sd": 0.21888,
+        "frac_neutral_within_0005": 0.378,
+        "u_b_debiased_per_zygote": 0.2658,
+        "frac_deleterious_per_zygote": 0.3562,
+        "s_b_relative_hat": 0.1275,
+        "ne_empirical": 612.5,
+        "desai_fisher_gamma_debiased": 1418.88
+      },
+      "haigh_diploid_regime": null
+    },
+    "A08": {
+      "arm_id": "A08",
+      "env_id": "E2",
+      "e0_food_yield": 0.095,
+      "elapsed_sec": 510.0,
+      "mean_y_gen0": -0.34661,
+      "mean_y_late": -0.04852,
+      "sd_y_late": 0.10702,
+      "mean_alive_end": 932.1,
+      "extinct_worlds_out_of_16": 0,
+      "mean_ne_late": 575.5,
+      "arena_cg_pearson_r": 0.9996,
+      "meselson_final": 0.8233489394187927,
+      "dfe_sham_controlled": null,
+      "haigh_diploid_regime": null
+    },
+    "A13": {
+      "arm_id": "A13",
+      "env_id": "E1",
+      "e0_food_yield": 0.095,
+      "elapsed_sec": 329.57,
+      "mean_y_gen0": -0.34915,
+      "mean_y_late": -0.16615,
+      "sd_y_late": 0.26489,
+      "mean_alive_end": 807.4,
+      "extinct_worlds_out_of_16": 1,
+      "mean_ne_late": 493.2,
+      "arena_cg_pearson_r": 0.9998,
+      "meselson_final": 0.7499539852142334,
+      "dfe_sham_controlled": null,
+      "haigh_diploid_regime": {
+        "ne_empirical": 493.2,
+        "u_d_per_2n_zygote": 0.0384,
+        "h_d_times_s_d": 0.01,
+        "ne_h_d_s_d": 4.932,
+        "n0_diploid_equilibrium": 10.6,
+        "mean_y_gen0": -0.34915,
+        "mean_y_late": -0.16615,
+        "above_gen0_floor": true,
+        "k_min_trajectory": [
+          [
+            480,
+            1.125
+          ],
+          [
+            960,
+            2.5
+          ],
+          [
+            1440,
+            4.5
+          ],
+          [
+            1920,
+            6.3125
+          ],
+          [
+            2400,
+            8.4375
+          ],
+          [
+            2880,
+            11.875
+          ],
+          [
+            3360,
+            14.8125
+          ],
+          [
+            3840,
+            17.4375
+          ],
+          [
+            4320,
+            19.5625
+          ],
+          [
+            4800,
+            23.0
+          ],
+          [
+            5280,
+            20.625
+          ],
+          [
+            5760,
+            22.5
+          ]
+        ],
+        "meselson_trajectory": [
+          [
+            480,
+            0.26891088485717773
+          ],
+          [
+            960,
+            0.35978376865386963
+          ],
+          [
+            1440,
+            0.43064799904823303
+          ],
+          [
+            1920,
+            0.49009549617767334
+          ],
+          [
+            2400,
+            0.5462183952331543
+          ],
+          [
+            2880,
+            0.587864875793457
+          ],
+          [
+            3360,
+            0.6276581287384033
+          ],
+          [
+            3840,
+            0.665347695350647
+          ],
+          [
+            4320,
+            0.7055459022521973
+          ],
+          [
+            4800,
+            0.7404046058654785
+          ],
+          [
+            5280,
+            0.7248661518096924
+          ],
+          [
+            5760,
+            0.7499539852142334
+          ]
+        ]
+      }
+    }
+  },
+  "monte_carlo_truth_table_power_10000": {
+    "k_worlds": 100,
+    "sesoi_bottleneck_dz": 0.35,
+    "n_trials": 10000,
+    "empirical_global_null_fwer": 0.0388,
+    "power_single_active_pillar_at_sesoi": 0.8145,
+    "power_at_least_one_when_all_active": 0.9871,
+    "power_all_three_simultaneously": 0.7612
+  }
+}
