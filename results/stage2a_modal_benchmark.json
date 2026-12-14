@@ -1,0 +1,62 @@
+{
+  "gpu_name": "NVIDIA L40S",
+  "vram_total_gb": 44.44,
+  "torch_version": "2.6.0+cu124",
+  "tiers": {
+    "Tier_L": {
+      "k_worlds": 100,
+      "n_max": 1024,
+      "simultaneous_organisms": 102400,
+      "g_end_planned": 5760,
+      "benchmarked_generations": 60,
+      "t_step_only_sec": 1.9834,
+      "t_cg_8ep_sec": 3.5371,
+      "t_gen_amortized_20g_cg_sec": 2.1604,
+      "peak_vram_gb": 10.802,
+      "est_16arm_holdout_hours_20g_cg": 55.31,
+      "est_16arm_holdout_usd_20g_cg": 107.85,
+      "est_16arm_holdout_hours_late20g_early160g": 51.67,
+      "est_16arm_holdout_usd_late20g_early160g": 100.76,
+      "sample_mean_alive_end": 321.4,
+      "sample_mean_ne": 75.3,
+      "sample_mean_ycg": -0.6173
+    },
+    "Tier_M_plus": {
+      "k_worlds": 80,
+      "n_max": 768,
+      "simultaneous_organisms": 61440,
+      "g_end_planned": 4800,
+      "benchmarked_generations": 40,
+      "t_step_only_sec": 1.2288,
+      "t_cg_8ep_sec": 2.3892,
+      "t_gen_amortized_20g_cg_sec": 1.3483,
+      "peak_vram_gb": 9.728,
+      "est_16arm_holdout_hours_20g_cg": 28.76,
+      "est_16arm_holdout_usd_20g_cg": 56.09,
+      "est_16arm_holdout_hours_late20g_early160g": 26.76,
+      "est_16arm_holdout_usd_late20g_early160g": 52.17,
+      "sample_mean_alive_end": 220.0,
+      "sample_mean_ne": 47.9,
+      "sample_mean_ycg": -0.6082
+    },
+    "Tier_M": {
+      "k_worlds": 64,
+      "n_max": 512,
+      "simultaneous_organisms": 32768,
+      "g_end_planned": 4800,
+      "benchmarked_generations": 40,
+      "t_step_only_sec": 0.6992,
+      "t_cg_8ep_sec": 1.608,
+      "t_gen_amortized_20g_cg_sec": 0.7797,
+      "peak_vram_gb": 9.196,
+      "est_16arm_holdout_hours_20g_cg": 16.63,
+      "est_16arm_holdout_usd_20g_cg": 32.43,
+      "est_16arm_holdout_hours_late20g_early160g": 15.28,
+      "est_16arm_holdout_usd_late20g_early160g": 29.8,
+      "sample_mean_alive_end": 142.5,
+      "sample_mean_ne": 32.4,
+      "sample_mean_ycg": -0.6399
+    }
+  },
+  "v5_1_rule_selected_tier_strict_20g": "Tier_M"
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 310" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans SC, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="1160" height="310" fill="#f8fafc" rx="10"/>
+  <text x="580" y="28" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Figure 1 · Project Karyon (V5): Diploid Chromosomal Karyotype, Morphogenesis &amp; Preregistered Matrix</text>
+  <text x="580" y="48" text-anchor="middle" font-size="11.5" fill="#475569">Preregistration DOI 10.5281/zenodo.25094650 · 16 Arms × 100 Holdout Worlds (90,001–90,100) × 1,024 Agents × 5,760 Generations</text>
+
+  <rect data-card="1" x="18" y="64" width="364" height="198" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="18" y="64" width="364" height="30" rx="8" fill="#ccfbf1"/>
+  <text x="30" y="84" font-size="12.5" font-weight="700" fill="#134e4a">A. Diploid Karyotype (2n: 4 × 16 = 64 Loci)</text>
+  <text x="28" y="114" font-size="10.8" fill="#1e293b">• Positional homology across all founders (C=4, L=16)</text>
+  <text x="28" y="138" font-size="10.8" fill="#1e293b">• 52 active genes: 8 TF, 10 LIG, 10 REC, 14 IN, 6 OUT, 4 PHY</text>
+  <text x="28" y="162" font-size="10.8" fill="#1e293b">• 12 interleaved silent slots {3, 8, 13} for tandem duplication</text>
+  <text x="28" y="186" font-size="10.8" fill="#1e293b">• Per allele: 3 discrete tags + 22 continuous parameters</text>
+  <text x="28" y="210" font-size="10.8" fill="#1e293b">• Meiosis: n_c = min(15, 1 + Poisson(0.5)) chiasmata/bivalent</text>
+
+  <rect data-card="1" x="398" y="64" width="364" height="198" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+  <rect x="398" y="64" width="364" height="30" rx="8" fill="#dbeafe"/>
+  <text x="410" y="84" font-size="12.5" font-weight="700" fill="#1e3a8a">B. Gene Regulation &amp; Receptor–Ligand Development</text>
+  <text x="408" y="114" font-size="10.8" fill="#1e293b">• T_dev = 6 TF-morphogen regulatory steps across 48 neurons</text>
+  <text x="408" y="138" font-size="10.8" fill="#1e293b">• Kacser–Burns Hill dosage: X = D² / (0.5² + D²)</text>
+  <text x="408" y="162" font-size="10.8" fill="#1e293b">• Cooperative binding (d²) + cis-morphogen m_env reversal</text>
+  <text x="408" y="186" font-size="10.8" fill="#1e293b">• Latent affinity W_tilde = g_W L Rᵀ (rank ≤ 8) + threshold τ_W</text>
+  <text x="408" y="210" font-size="10.8" fill="#1e293b">• Bottleneck: 1,408 haploid floats → 3,216 neural weights</text>
+
+  <rect data-card="1" x="778" y="64" width="364" height="198" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+  <rect x="778" y="64" width="364" height="30" rx="8" fill="#ede9fe"/>
+  <text x="790" y="84" font-size="12.5" font-weight="700" fill="#4c1d95">C. Four Regimes &amp; Closed FWER ≤ 0.05 Truth Table</text>
+  <text x="788" y="114" font-size="10.8" fill="#1e293b">• E0 Static: TOST equivalence within ±0.02425 (A02 vs A01)</text>
+  <text x="788" y="138" font-size="10.8" fill="#1e293b">• E1 Combinatorial (P1): XOR + 8-tick memory + thermal wave</text>
+  <text x="788" y="162" font-size="10.8" fill="#1e293b">• E2 Two-Axis Cyclic (P2): T₁=160, T₂=240 (960-gen supercycle)</text>
+  <text x="788" y="186" font-size="10.8" fill="#1e293b">• E1-Load (P3): non-reverting defects (h_d=0.25, N_e h_d s_d≈4.9)</text>
+  <text x="788" y="210" font-size="10.8" fill="#1e293b">• Split FWER: α₊=0.025 (IUT P₁..P₃) + α₋=0.025 (harms D₀..D₃)</text>
+
+  <rect data-card="1" x="18" y="272" width="1124" height="28" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="580" y="290" text-anchor="middle" font-size="10.8" font-weight="600" fill="#334155">Controls: 2n Apomixis (no meiosis) · 2n Linear (h_dom=0.5) · 1n Haploid (μ-matched) · Free Shuffle (r=0.5) · Modifier p_sex · 2× Male Cost</text>
+</svg>

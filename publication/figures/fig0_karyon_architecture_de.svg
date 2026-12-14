@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 310" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans SC, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="1160" height="310" fill="#f8fafc" rx="10"/>
+  <text x="580" y="28" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">Abbildung 1 · Project Karyon (V5): Diploider Karyotyp, Entwicklungs-Morphogenese &amp; Versuchsmatrix</text>
+  <text x="580" y="48" text-anchor="middle" font-size="11.5" fill="#475569">Präregistrierung DOI 10.5281/zenodo.25094650 · 16 Arme × 100 Holdout-Welten (90.001–90.100) × 1.024 Individuen × 5.760 Generationen</text>
+
+  <rect data-card="1" x="18" y="64" width="364" height="198" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="18" y="64" width="364" height="30" rx="8" fill="#ccfbf1"/>
+  <text x="30" y="84" font-size="12.5" font-weight="700" fill="#134e4a">A. Diploider Karyotyp (2n: 4 × 16 = 64 Loci)</text>
+  <text x="28" y="114" font-size="10.8" fill="#1e293b">• Positionshomologie über alle Gründer (C=4, L=16)</text>
+  <text x="28" y="138" font-size="10.8" fill="#1e293b">• 52 aktive Gene: 8 TF, 10 LIG, 10 REC, 14 IN, 6 OUT, 4 PHY</text>
+  <text x="28" y="162" font-size="10.8" fill="#1e293b">• 12 verteilte Reserve-Slots {3, 8, 13} für Duplikationen</text>
+  <text x="28" y="186" font-size="10.8" fill="#1e293b">• Pro Allel: 3 diskrete Felder + 22 kontinuierliche Werte</text>
+  <text x="28" y="210" font-size="10.8" fill="#1e293b">• Meiose: n_c = min(15, 1 + Poisson(0,5)) Chiasmata/Paar</text>
+
+  <rect data-card="1" x="398" y="64" width="364" height="198" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+  <rect x="398" y="64" width="364" height="30" rx="8" fill="#dbeafe"/>
+  <text x="410" y="84" font-size="12.5" font-weight="700" fill="#1e3a8a">B. Genregulation &amp; Rezeptor-Ligand-Morphogenese</text>
+  <text x="408" y="114" font-size="10.8" fill="#1e293b">• T_dev = 6 Regulationsschritte auf 48 Gewebe-Neuronen</text>
+  <text x="408" y="138" font-size="10.8" fill="#1e293b">• Kacser-Burns-Hill-Dosierung: X = D² / (0,5² + D²)</text>
+  <text x="408" y="162" font-size="10.8" fill="#1e293b">• Kooperative Bindung (d²) + cis-Signal m_env Umkehr</text>
+  <text x="408" y="186" font-size="10.8" fill="#1e293b">• Latente Affinität W_tilde = g_W L Rᵀ (Rang ≤ 8) + Schwelle τ_W</text>
+  <text x="408" y="210" font-size="10.8" fill="#1e293b">• Kompression: 1.408 haploide Werte → 3.216 Netzparameter</text>
+
+  <rect data-card="1" x="778" y="64" width="364" height="198" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+  <rect x="778" y="64" width="364" height="30" rx="8" fill="#ede9fe"/>
+  <text x="790" y="84" font-size="12.5" font-weight="700" fill="#4c1d95">C. Vier Regime &amp; Geschlossene FWER ≤ 0,05 Logik</text>
+  <text x="788" y="114" font-size="10.8" fill="#1e293b">• E0 Statisch: TOST-Äquivalenz in ±0,02425 (A02 vs A01)</text>
+  <text x="788" y="138" font-size="10.8" fill="#1e293b">• E1 Kombinatorik (P1): XOR + 8-Tick-Puls + Thermoband</text>
+  <text x="788" y="162" font-size="10.8" fill="#1e293b">• E2 Zwei-Achsen-Wechsel (P2): T₁=160, T₂=240 (Superzyklus 960)</text>
+  <text x="788" y="186" font-size="10.8" fill="#1e293b">• E1-Load (P3): irreversible Last (h_d=0,25, N_e h_d s_d≈4,9)</text>
+  <text x="788" y="210" font-size="10.8" fill="#1e293b">• Fehlerbudget: α₊=0,025 (IUT P₁..P₃) + α₋=0,025 (Schäden D₀..D₃)</text>
+
+  <rect data-card="1" x="18" y="272" width="1124" height="28" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="580" y="290" text-anchor="middle" font-size="10.8" font-weight="600" fill="#334155">Kontrollen: 2n Apomixis (ohne Meiose) · 2n Linear (h_dom=0,5) · 1n Haploid (μ-gleich) · Freier Shuffle (r=0,5) · Modifier p_sex · 2× Kosten</text>
+</svg>

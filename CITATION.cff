@@ -1,12 +1,19 @@
 cff-version: 1.2.0
-title: "Karyon: Diploid Developmental Genetics, Emergent Functional Dominance, and Meiotic Recombination in Evolving Recurrent Neural Controllers (Executable Preregistration)"
-message: "If you reference the Project Karyon (V5.1) executable preregistration or simulation engine, please cite it using the metadata below."
+title: "Karyon: Diploid Developmental Genetics, Emergent Functional Dominance, and Meiotic Recombination in Evolving Recurrent Neural Controllers"
+message: "If you reference Project Karyon (V5.1), its preregistered dataset, or its simulation engine, please cite it using the metadata below."
 type: software
-version: "0.1.0-preregistration"
-date-released: "2026-12-11"
+version: "1.0.0"
+date-released: "2026-12-14"
 url: "https://luminea-research.org"
 repository-code: "https://github.com/Luminea-Research/karyon"
 license: "Apache-2.0"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25094649"
+    description: "Zenodo Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25094650"
+    description: "Zenodo Frozen Executable Preregistration (v0.1.0-preregistration)"
 authors:
   - family-names: "Schweizer"
     given-names: "Martin"
@@ -17,5 +24,6 @@ keywords:
   - developmental-morphogenesis
   - dominance-reversal
   - meiotic-recombination
+  - mutational-load-purging
   - artificial-life
-  - executable-preregistration
+  - preregistered-study

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 310" font-family="Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans SC, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="1160" height="310" fill="#f8fafc" rx="10"/>
+  <text x="580" y="28" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">图 1 · Project Karyon (V5)：二倍体染色体核型、发育形态发生与预注册实验矩阵</text>
+  <text x="580" y="48" text-anchor="middle" font-size="11.5" fill="#475569">预注册 DOI 10.5281/zenodo.25094650 · 16 组实验臂 × 100 个保留世界 (90,001–90,100) × 1,024 个体 × 5,760 代</text>
+
+  <rect data-card="1" x="18" y="64" width="364" height="198" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+  <rect x="18" y="64" width="364" height="30" rx="8" fill="#ccfbf1"/>
+  <text x="30" y="84" font-size="12.5" font-weight="700" fill="#134e4a">A. 二倍体染色体核型 (2n: 4 × 16 = 64 位点)</text>
+  <text x="28" y="114" font-size="10.8" fill="#1e293b">• 全体奠基者共享位置同源性 (C=4, L=16)</text>
+  <text x="28" y="138" font-size="10.8" fill="#1e293b">• 52 个活性基因：8 TF, 10 LIG, 10 REC, 14 IN, 6 OUT, 4 PHY</text>
+  <text x="28" y="162" font-size="10.8" fill="#1e293b">• 12 个均匀穿插静默位点 {3, 8, 13} 支持串联复制</text>
+  <text x="28" y="186" font-size="10.8" fill="#1e293b">• 每个等位基因含 3 个离散标签与 22 个连续参数</text>
+  <text x="28" y="210" font-size="10.8" fill="#1e293b">• 减数分裂：每对同源染色体 n_c = min(15, 1 + Poisson(0.5)) 交叉</text>
+
+  <rect data-card="1" x="398" y="64" width="364" height="198" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5"/>
+  <rect x="398" y="64" width="364" height="30" rx="8" fill="#dbeafe"/>
+  <text x="410" y="84" font-size="12.5" font-weight="700" fill="#1e3a8a">B. 基因调控与受体-配体神经发育映射</text>
+  <text x="408" y="114" font-size="10.8" fill="#1e293b">• 在 48 个空间神经元上执行 T_dev = 6 步转录调控</text>
+  <text x="408" y="138" font-size="10.8" fill="#1e293b">• Kacser–Burns 剂量饱和效应：X = D² / (0.5² + D²)</text>
+  <text x="408" y="162" font-size="10.8" fill="#1e293b">• 协同结合 (d²) 与顺式环境形态素 m_env 显性反转</text>
+  <text x="408" y="186" font-size="10.8" fill="#1e293b">• 潜在亲和矩阵 W_tilde = g_W L Rᵀ (秩 ≤ 8) 与软阈值 τ_W</text>
+  <text x="408" y="210" font-size="10.8" fill="#1e293b">• 基因组瓶颈压缩：1,408 单倍体参数 → 3,216 神经连接参数</text>
+
+  <rect data-card="1" x="778" y="64" width="364" height="198" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+  <rect x="778" y="64" width="364" height="30" rx="8" fill="#ede9fe"/>
+  <text x="790" y="84" font-size="12.5" font-weight="700" fill="#4c1d95">C. 四类生态机制与闭合族系误差控制 (FWER ≤ 0.05)</text>
+  <text x="788" y="114" font-size="10.8" fill="#1e293b">• E0 静态对照：±0.02425 范围内 TOST 等效检验 (A02 对 A01)</text>
+  <text x="788" y="138" font-size="10.8" fill="#1e293b">• E1 组合任务 (P1)：异或辨别 + 8 步脉冲记忆 + 热波调节</text>
+  <text x="788" y="162" font-size="10.8" fill="#1e293b">• E2 双轴周期切换 (P2)：T₁=160, T₂=240 (960 代超周期)</text>
+  <text x="788" y="186" font-size="10.8" fill="#1e293b">• E1-Load 负荷纯化 (P3)：不可逆部分隐性负荷 (h_d=0.25)</text>
+  <text x="788" y="210" font-size="10.8" fill="#1e293b">• 误差预算拆分：α₊=0.025 (证实 P₁..P₃) + α₋=0.025 (损害 D₀..D₃)</text>
+
+  <rect data-card="1" x="18" y="272" width="1124" height="28" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="580" y="290" text-anchor="middle" font-size="10.8" font-weight="600" fill="#334155">因果对照：2n 无融合生殖 · 2n 线性共显性 (h_dom=0.5) · 1n 单倍体 · 自由洗牌 (r=0.5) · 可演化重组率 p_sex · 双倍雄性代价</text>
+</svg>

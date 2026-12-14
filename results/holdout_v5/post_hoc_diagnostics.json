@@ -1,0 +1,44 @@
+{
+  "description": "Post-hoc supplementary diagnostics added prior to v1.0.0 release following external peer review. Original preregistered verdict JSON (preregistered_truth_table_verdict.json) and all 13 SHA256-frozen files remain completely untouched.",
+  "e0_tost_comparison": {
+    "contrast": "A02 - A01",
+    "k_worlds": 100,
+    "delta_eq": 0.02425,
+    "mean_diff": -0.00057,
+    "sd_diff": 0.162407,
+    "se_diff": 0.016241,
+    "delta_eq_in_sd": 0.1493,
+    "preregistered_wilcoxon_tost": {
+      "p_low": 0.00467,
+      "p_high": 0.04635,
+      "p_tost": 0.04635,
+      "equivalent_at_0_05": true
+    },
+    "post_hoc_parametric_paired_t_tost": {
+      "df": 99,
+      "t_low": 1.4581,
+      "p_low": 0.07399,
+      "t_high": 1.5283,
+      "p_high": 0.06482,
+      "p_tost": 0.07399,
+      "ci90_low": -0.02754,
+      "ci90_high": 0.02640,
+      "equivalent_at_0_05": false
+    }
+  },
+  "e2_supercycle_and_late_window_erratum": {
+    "axis1_toggle_interval_gens": 160,
+    "axis1_full_period_gens": 320,
+    "axis2_toggle_interval_gens": 240,
+    "axis2_full_period_gens": 480,
+    "true_joint_supercycle_gens": 960,
+    "full_supercycles_in_5760_gens": 6,
+    "preregistered_late_window": [5280, 5760],
+    "late_window_regime_generations": {
+      "R_mp_(-1,+1)": 160,
+      "R_pp_(+1,+1)": 80,
+      "R_pm_(+1,-1)": 80,
+      "R_mm_(-1,-1)": 160
+    }
+  }
+}
